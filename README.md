@@ -1,6 +1,15 @@
 ## Hey <img src="https://raw.githubusercontent.com/TheDudeThatCode/TheDudeThatCode/master/Assets/Hi.gif" width="24px" alt="Wave" />, I'm Aryan!
 
 <p align="left">
+  <a href="https://www.linkedin.com/in/aryan-gupta-a55865376/">
+    <img width="30px" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" />
+  </a>&nbsp;&nbsp;&nbsp;
+  <a href="https://leetcode.com/u/aryangupta89/">
+    <img width="30px" src="https://cdn.simpleicons.org/leetcode/FFA116" alt="LeetCode" />
+  </a>&nbsp;&nbsp;&nbsp;
+  <a href="https://codeforces.com/profile/aryangup451">
+    <img width="30px" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codeforces.svg" alt="Codeforces" />
+  </a>&nbsp;&nbsp;&nbsp;
   <a href="mailto:aryangup451@gmail.com">
     <img width="30px" src="https://cdn.simpleicons.org/gmail/EA4335" alt="Gmail" />
   </a>&nbsp;&nbsp;&nbsp;
