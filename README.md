@@ -15,7 +15,7 @@
 
 <h3> About Me  🚀 </h3>
 <p>
-🔭 I'm a Software Engineer focused on building fast, reliable backend systems, distributed caches, and developer tooling.
+🔭 I'm a Tech Undergrad, focused on building fast, reliable backend systems, distributed caches, and developer tooling.
 </p><p>
 📎 Obsessed with how things work under the hood — latency, concurrency, query execution engines, and clean architecture.
 </p><p>
