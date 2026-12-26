@@ -15,6 +15,9 @@
   </a>&nbsp;&nbsp;&nbsp;
   <a href="https://github.com/aryangup451-del">
     <img width="30px" src="https://cdn.simpleicons.org/github/181717/FFFFFF" alt="GitHub" />
+  </a>&nbsp;&nbsp;&nbsp;
+  <a href="https://dev.to/aryangup451del">
+    <img width="30px" src="https://cdn.simpleicons.org/devdotto/0A0A0A/FFFFFF" alt="DEV.to" />
   </a>
 </p>
 
